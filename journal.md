@@ -141,7 +141,7 @@ As to what this unifying theme would be... I think that I want to do something w
 
 ## Entry 9
 
-### 17/24/2026
+### 24/11/2026
 
 #### Final Project 2/4
 
@@ -162,3 +162,15 @@ Maybe not all of them have to be interactive, I also want to try and make a cool
 Overall, I am feeling a bit unsure and nervous. Mostly about the presentation part, since I am not good with presentations in general. But also because I feel like I won't have much to show by then...
 
 For the title screen, maybe I can also try and make a simple menu in HTML/css, and it would redirect you to each prototype hosted separately on github pages... 
+
+## Entry 10
+
+### 1/12/2026
+
+#### Final Project 3/4
+
+## Entry 11
+
+### 8/12/2026
+
+#### Final Project 4/4
