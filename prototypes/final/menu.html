@@ -14,13 +14,49 @@ body {
   align-content: center;
   height: 100vh; /* Body is the height of the viewport */
   overflow: hidden; /* Hide anything that goes off the window size */
+  font-size: 4rem;
+  color: white;
+    text-align: center;
+    text-shadow: 0px 5px 5px #6a6a6a;
 }
 
-div {
-  background-color: lightgrey;
+
+
+.wrapper {
+background: #bfbfbf;
+background: linear-gradient(0deg,rgba(191, 191, 191, 1) 0%, rgba(0, 0, 0, 1) 42%);
   width: 800px;
   height: 600px;
+  align-content: center;
+  justify-content: center;
 
+  
+}
+
+.container {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  gap: 20px;
+  margin: 50px;
+  padding: 10px;
+  
+}
+
+img{
+width: 100%;
+height: 100%;
+object-fit: cover;
+  display: flex;
+    box-shadow: 0px 4px 5px rgb(0, 0, 0);
+    box-sizing: border-box;
+    border: 3px solid rgb(255, 255, 255);
+      opacity: 0.5;
+       
+}
+
+img:hover {
+	opacity: 1;
+	transition: .2s ease-in-out;
 }
 </style>
 
@@ -28,7 +64,17 @@ div {
 </head>
 <body>
 
-<div>
+<div class=wrapper>
+
+<p>Shadow Play</p>
+<div class="container">
+  <div><a href="https://m4820.github.io/cart253/prototypes/final/pt1/"><img src="assets/images/placeholder2.png"></a></div>
+  <div><a href="https://m4820.github.io/cart253/prototypes/final/pt2/"><img src="assets/images/placeholder1.png"></a></div>
+  <div><a href="https://m4820.github.io/cart253/prototypes/final/pt3/"><img src="assets/images/placeholder3.png"></a></div>
+  <div><img src="assets/images/placeholder4.png"></div>
+  <div><img src="assets/images/placeholder4.png"></div>
+  <div><img src="assets/images/placeholder4.png"></div>
+</div>
 
 </div>
 
