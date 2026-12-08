@@ -96,3 +96,9 @@ function mouseReleased() {
 
     mover.trail.length = 0;
 }
+
+// function keyPressed() {
+//   if (key === 's') {
+//      saveCanvas();
+//   }
+// }
