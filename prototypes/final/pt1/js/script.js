@@ -81,6 +81,7 @@ function moveUser() {
 function drawUser() {
   push();
   noStroke();
+  
   fill(user.fill);
   ellipse(user.x, user.y, user.size);
   pop();
@@ -96,6 +97,8 @@ function drawPuck() {
 
   push();
   noStroke();
+    drawingContext.shadowBlur = 50;
+  drawingContext.shadowColor = color("#ffffff");
   fill(puck.fill);
   ellipse(x, y, puck.size);
 
