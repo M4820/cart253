@@ -46,6 +46,7 @@ function mousePressed() {
 
 }
 
+
 function drawBrush(x, y) {
   mover.x = mouseX;
   mover.y = mouseY;
@@ -89,4 +90,9 @@ function drawBrush(x, y) {
     // It's kind of the opposite of push()
     mover.trail.shift();
   }
+}
+
+function mouseReleased() {
+
+    mover.trail.length = 0;
 }
