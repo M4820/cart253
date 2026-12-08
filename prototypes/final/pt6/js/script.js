@@ -80,6 +80,8 @@ function draw() {
   moveCloud1();
   wrapCloud1();
   drawCloud1();
+
+  
   moveCloud2();
   wrapCloud2();
   drawCloud2();
