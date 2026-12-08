@@ -35,6 +35,7 @@ function draw() {
     background(0);
     push();
     noStroke();
+    
     fill(255); 
     ellipse(mouseX, mouseY, light.size);
     pop();
