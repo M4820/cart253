@@ -26,7 +26,7 @@ const cloudgif1 = {
 
 const cloudgif2 = {
   // Position and size
-  x: 600,
+  x: 750,
   y: 100,
 
   // Velocity moves it up and to the right
