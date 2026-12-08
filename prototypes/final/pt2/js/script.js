@@ -32,7 +32,6 @@ function setup() {
 
 function draw() {
 
-    frameRate(30);
     background(0);
     push();
     noStroke();
