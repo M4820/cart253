@@ -1,104 +1,107 @@
-/**
- * A trail
- * Pippin Barr
- *
- * Draws a shape that leaves a trail as it moves by storing
- * previous positions in an array
+/** Prototype #4
+ *  Mona Belfedhal
  * 
- * https://editor.p5js.org/pippinbarr/sketches/5wgSl1Uj7
+ * Draw with a circle that leaves a fading trail
+ * 
+ * Credits: 
+ * A trail by Pippin Barr (https://editor.p5js.org/pippinbarr/sketches/5wgSl1Uj7) 
+ * shadowBlur & shadowColor by protob on Stack Overflow (https://stackoverflow.com/a/75952280)
+
  */
 
 "use strict";
 
-const mover = {
-  // Size of the shape we move with the mouse
-  diameter: 90,
+//properties of the circle
+const circle = {
+
+  size: 90,
   // Maximum length of the trail
   maxTrailLength: 30,
-  // The trail itself will be stored here
+  // Array in which the trail will be stored
   trail: []
 };
 
-/**
- * Creates a canvas
- */
+
+//canvas size and background color
 function setup() {
   createCanvas(800, 600);
   background(255);
-  // Looks nicer without the cursor?
+
+
+//hides the cursor
   noCursor();
 }
 
-/**
- * Draws the rings with a for loop
- */
+//draws the canvas
 function draw() {
-        //  background(0,0,0,60);
-        background('#ffffff20');
+//background not at full opacity to make it fade away
+        background('#ffffff63');
 
+
+        //when the mouse is pressed, draw the circle
             if (mouseIsPressed === true) {
                 mousePressed();
             }
 
 }
 function mousePressed() {
-  drawBrush(mouseX, mouseY);
+  drawCircle(mouseX, mouseY);
 
 }
 
 
-function drawBrush(x, y) {
-  mover.x = mouseX;
-  mover.y = mouseY;
+function drawCircle(x, y) {
+
+  //set circle at mouse position
+  circle.x = mouseX;
+  circle.y = mouseY;
   
-  for (let i = 0; i < mover.trail.length; i++) {
+  //for loop
+  for (let i = 0; i < circle.trail.length; i++) {
     // The current element of the trail
-    let element = mover.trail[i];
+    let element = circle.trail[i];
     // Get the shade for this element of the trail
-    // based on its position in the array (older trail elements
-    // will be darker)
-        let shade = map(i, 255, mover.trail.length, 0, 200);
+        let shade = map(i, 255, circle.trail.length, 0, 200);
     
     // Draw the element
     push();
     noStroke();
   
     fill(shade);
-    ellipse(element.x, element.y, mover.diameter - 10);
+    ellipse(element.x, element.y, circle.size - 10);
     pop();
   }
   
-  // Draw the main shape (aligned to the mouse)
+  // Draws the white circle
   push();
   noStroke();
   fill(255);
-      drawingContext.shadowBlur = 100;
+  
+  //glowing effect
+  drawingContext.shadowBlur = 100;
   drawingContext.shadowColor = color("#ffffff");
-  ellipse(mover.x, mover.y, mover.diameter);
+
+  ellipse(circle.x, circle.y, circle.size);
   pop();
   
-  // Add the current position to the trail using the mover's
+  // Add the current position to the trail using the circle's
   // current x and y
-  mover.trail.push({
-    x: mover.x,
-    y: mover.y
+  circle.trail.push({
+    x: circle.x,
+    y: circle.y
   });
     
   // Check if the trail is too long and remove the oldest if so
-  if (mover.trail.length >= mover.maxTrailLength) {
+  if (circle.trail.length >= circle.maxTrailLength) {
     // shift() will remove the "oldest" element
-    // It's kind of the opposite of push()
-    mover.trail.shift();
+    circle.trail.shift();
   }
 }
 
+
+//when the mouse is released, reset array
 function mouseReleased() {
 
-    mover.trail.length = 0;
+    circle.trail.length = 0;
 }
 
-// function keyPressed() {
-//   if (key === 's') {
-//      saveCanvas();
-//   }
-// }
