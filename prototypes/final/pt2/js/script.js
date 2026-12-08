@@ -1,59 +1,75 @@
-/**
-https://pippinbarr.com/cart253/topics/arrays/sequential-arrays-in-practice.html
-https://stackoverflow.com/questions/75952224/in-p5-js-how-can-you-make-drawingcontext-only-affect-one-shape shadow
-https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/filter-function/brightness filter
+/** Prototype #2
+ *  Mona Belfedhal
+ * 
+ * References used:
+ * Speech! Speech! by Pippin Barr (https://pippinbarr.com/cart253/topics/arrays/sequential-arrays-in-practice.html) 
+ * shadowBlur & shadowColor by protob on Stack Overflow (https://stackoverflow.com/a/75952280)
+ * brightness() CSS function (MDN) (https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/filter-function/brightness) (MDN)
  */
 
-"use strict";
-let speech = ["🖐️", "✌️", "👌", "🫱", "☝️"];
-let speechIndex = 0;
 
+"use strict";
+
+
+//the array containing the poses
+let hands = ["🖐️", "✌️", "👌", "🫱", "☝️"];
+let handsIndex = 0;
+
+
+//canvas size
 function setup() {
     createCanvas(800, 600);
-   
 
 }
+
+//the background is not at full opacity, making the hands appear to be fading away
 function draw() {
  background(255,255,255,50);
 }
 
 
 function keyPressed() {
-    // Increase the index
+
+    // Increase the index by pressing the spacebar
     if (keyCode === 32) {
-        speechIndex = speechIndex + 1;
+        handsIndex = handsIndex + 1;
     }
 
  
-    // Check if the index is too high for the array's length!
-    if (speechIndex >= speech.length) {
-        // If so, reset it to 0 (go back to the beginning)
-        speechIndex = 0;
+    // if the index is too high for the array's length, reset it to 0
+    if (handsIndex >= hands.length) {
+   
+        handsIndex = 0;
     }
     
-    // If you wanted to be very fancy you can use modulo instead:
-    
+   
 }
 
-function stamp(x, y) {
+//drawing the hands
+function hand(x, y) {
 
-      let currentLine = speech[speechIndex];
-  // A rounded rectangle (border of the stamp)
-  push();
-   fill(0);
+    let currentHand = hands[handsIndex];
+
+    push();
+    fill(0);
     rectMode(CENTER);
     textAlign(CENTER, CENTER);
     textSize(400);
-  drawingContext.shadowBlur = 20;
-  drawingContext.shadowColor = color("#000000");
+
+    //shadow around the hands
+    drawingContext.shadowBlur = 20;
+    drawingContext.shadowColor = color("#000000");
+
+    //in order to make the hands silhouetted, set brightness to 0
     drawingContext.filter = 'brightness(0)';
-  text(currentLine, x, y, 100);
-  pop();
+    text(currentHand, x, y, 100);
+    pop();
 
 }
 
+//when the mouse is pressed, display a hand and reduce the framerate
 function mousePressed() {
 
-    stamp(mouseX, mouseY);
-   frameRate(3);
+    hand(mouseX, mouseY);
+    frameRate(3);
 }
