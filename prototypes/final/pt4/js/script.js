@@ -14,7 +14,7 @@ const mover = {
   // Size of the shape we move with the mouse
   diameter: 90,
   // Maximum length of the trail
-  maxTrailLength: 10,
+  maxTrailLength: 30,
   // The trail itself will be stored here
   trail: []
 };
@@ -24,7 +24,7 @@ const mover = {
  */
 function setup() {
   createCanvas(800, 600);
-  
+  background(255);
   // Looks nicer without the cursor?
   noCursor();
 }
@@ -33,8 +33,20 @@ function setup() {
  * Draws the rings with a for loop
  */
 function draw() {
-         background(0,0,0,60);
+        //  background(0,0,0,60);
+        background('#ffffff20');
 
+            if (mouseIsPressed === true) {
+                mousePressed();
+            }
+
+}
+function mousePressed() {
+  drawBrush(mouseX, mouseY);
+
+}
+
+function drawBrush(x, y) {
   mover.x = mouseX;
   mover.y = mouseY;
   
@@ -44,15 +56,14 @@ function draw() {
     // Get the shade for this element of the trail
     // based on its position in the array (older trail elements
     // will be darker)
-        let shade = map(i, 0, mover.trail.length, 50, 255);
+        let shade = map(i, 255, mover.trail.length, 0, 200);
     
     // Draw the element
     push();
     noStroke();
-          drawingContext.shadowBlur = 50;
-  drawingContext.shadowColor = color("#ffffff58");
+  
     fill(shade);
-    ellipse(element.x, element.y, mover.diameter);
+    ellipse(element.x, element.y, mover.diameter - 10);
     pop();
   }
   
@@ -60,7 +71,7 @@ function draw() {
   push();
   noStroke();
   fill(255);
-      drawingContext.shadowBlur = 50;
+      drawingContext.shadowBlur = 100;
   drawingContext.shadowColor = color("#ffffff");
   ellipse(mover.x, mover.y, mover.diameter);
   pop();
