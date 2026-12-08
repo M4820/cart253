@@ -1,7 +1,9 @@
 /** Prototype #2
  *  Mona Belfedhal
  * 
- * References used:
+ * Click to make shadowed hands appear. Press spacebar to cycle between different poses.
+ * 
+ * Credits: 
  * Speech! Speech! by Pippin Barr (https://pippinbarr.com/cart253/topics/arrays/sequential-arrays-in-practice.html) 
  * shadowBlur & shadowColor by protob on Stack Overflow (https://stackoverflow.com/a/75952280)
  * brightness() CSS function (MDN) (https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/filter-function/brightness) (MDN)

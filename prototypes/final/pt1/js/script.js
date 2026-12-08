@@ -1,7 +1,9 @@
 /** Prototype #1
  *  Mona Belfedhal
  * 
- * References used:
+ * A sun following the cursor. When they overlap, the background turns dark.
+ * 
+ * Credits: 
  * Circle Master by Pippin Barr (https://editor.p5js.org/kjhollen/sketches/rJItdyEt-)
  * Easing: follow/lag behind cursor by kjhollen (https://editor.p5js.org/kjhollen/sketches/rJItdyEt-)
  * shadowBlur & shadowColor by protob on Stack Overflow (https://stackoverflow.com/a/75952280)

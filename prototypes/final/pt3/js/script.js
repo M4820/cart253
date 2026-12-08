@@ -1,112 +1,113 @@
-/**
-
-
-https://openprocessing.org/@MrErdreich/983296
+/** Prototype #3
+ *  Mona Belfedhal
+ * 
+ * Use a flashlight to reveal a bouncing ball. Hold the mouse to make the light bigger
+ * 
+ * Credits:
+ * DVD Screensaver by Jason Erdreich (https://openprocessing.org/@MrErdreich/983296)
  */
+
 
 "use strict";
 
-const letters = `abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ`
+//properties the bouncing circle
+let circlex;
+let circley;
+let circleSpeed = 7;
+let circleDirectionX = 1;
+let circleDirectionY = 1;
 
-// let letterspos = {
-//     x: random(width),
-//     y: random(height),
-// }
-var boxx;
-var boxy;
-var boxSpeed = 7;
-var boxDirectionX = 1;
-var boxDirectionY = 1;
 
+//properties of the light
 let light = {
-
 x: 0,
 y: 0,
 size: 150,
-
 };
 
-//draws the canvas
+
+//canvas size
 function setup() {
     createCanvas(800, 600);
 
-    boxx = width/2;
-	boxy = height/2;
+
+	//starting position of the circle
+    circlex = width/2;
+	circley = height/2;
 
 	
 
-	noStroke();
-	
-	//prepare modes
-	rectMode(CENTER); //sets origin of box coordinate to center
-	imageMode(CENTER);
+	//sets origin of circle coordinate to center
+	rectMode(CENTER); 
+
 }
 
-
+//draws the canvas
 function draw() {
 
     background(0);
+
+
+	//draw the light
     push();
     noStroke();
-    
     fill(255); 
     ellipse(mouseX, mouseY, light.size);
     pop();
-    
-    
 
-
+	//call mousePressed function when the mouse is being pressed
         if (mouseIsPressed === true) {
             mousePressed();
-
-        } else {
-            mouseReleased();
         }
 
+
+	//set the minimum and maximum size of the mouse
     let maxLightSize = constrain(light.size, 150, 250);
 
+
+	//when the mouse is released, reduce light size
     light.size = maxLightSize -=4;
 
+    //draws the bouncing circle
+	push();
+	fill(0);
+	ellipse(circlex, circley, 50);
+	pop();
 
-push();
-fill(0);
-ellipse(boxx, boxy, 50);
-pop();
-boxx = boxx + (boxDirectionX*boxSpeed); //move horizontally
-	boxy = boxy + (boxDirectionY*boxSpeed); //move vertically
+
+    circlex = circlex + (circleDirectionX*circleSpeed); //move horizontally
+	circley = circley + (circleDirectionY*circleSpeed); //move vertically
 	
 	//bounce functions
-	if(boxy >= height){
+	if(circley >= height){
 		//hit bottom wall
 	
-		boxDirectionY = boxDirectionY*-1; //change direction
+		circleDirectionY = circleDirectionY*-1; //change direction
 	}//close > h
 	
-	if(boxx >= width){
+	if(circlex >= width){
 		//hit right wall
 
-		boxDirectionX = boxDirectionX*-1; //change direction
+		circleDirectionX = circleDirectionX*-1; //change direction
 	}//close hit R
 	
-	if(boxy <= 0){
+	if(circley <= 0){
 		//hit top wall
 
-		boxDirectionY = boxDirectionY*-1; //change direction
+		circleDirectionY = circleDirectionY*-1; //change direction
 	}//close < 0
 	
-	if(boxx <= 0){
+	if(circlex <= 0){
 		//hit left wall
 
-		boxDirectionX = boxDirectionX*-1; //change direction
+		circleDirectionX = circleDirectionX*-1; //change direction
 	}//close hit L
 	
-
-
 }
 
 
 
-
+//when the mouse is pressed, increase the size of the light
 function mousePressed() {
 
     light.size +=5;
