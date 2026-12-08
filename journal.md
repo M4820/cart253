@@ -165,12 +165,6 @@ For the title screen, maybe I can also try and make a simple menu in HTML/css, a
 
 ## Entry 10
 
-### 1/12/2026
-
-#### Final Project 3/4
-
-## Entry 11
-
 ### 8/12/2026
 
-#### Final Project 4/4
+#### Final Project 3/3 (?)
