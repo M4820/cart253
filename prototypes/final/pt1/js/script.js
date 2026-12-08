@@ -12,8 +12,8 @@
 
 
 //starting postion
-let x = 200;
-let y = 300;
+let x = 0;
+let y = 0;
 
 //easing movement of the sun
 let easing = 0.05;
