@@ -33,7 +33,7 @@ function setup() {
     boxx = width/2;
 	boxy = height/2;
 
-	//intial color
+	
 
 	noStroke();
 	

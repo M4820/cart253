@@ -9,7 +9,7 @@
 let x = -300;
 let y = -300;
 let easing = 0.05; // 1.0 to 0
-let intitialbackground = 90
+let intitialbackground = 75
 
 
 
@@ -21,8 +21,8 @@ const user = {
 };
 
 const puck = {
-  x: 200,
-  y: 289,
+  x: undefined,
+  y: undefined,
   size: 200,
   fill: "#ffffff",
   velocity:
@@ -95,12 +95,15 @@ function drawPuck() {
     let targetY = mouseY;
     y = y + ((targetY - y) * easing);
 
+    puck.x = x;
+    puck.y = y;
+
   push();
   noStroke();
-    drawingContext.shadowBlur = 50;
+  drawingContext.shadowBlur = 50;
   drawingContext.shadowColor = color("#ffffff");
   fill(puck.fill);
-  ellipse(x, y, puck.size);
+  ellipse(puck.x, puck.y, puck.size);
 
   pop();
 }
@@ -109,18 +112,18 @@ function drawPuck() {
 function checkTarget()
 {
 
-    let maxbrightness = constrain(0, intitialbackground, 100);
+    let maxbrightness = constrain(intitialbackground, 0, 75);
 
 
     const d = dist(user.x, user.y, puck.x, puck.y);
     // Check if that distance is smaller than their two radii, 
     // because if it is, they are overlapping by the amazing
     // power of geometry!
-    const overlap = (d < user.size*2 + puck.size*0.7);
+    const overlap = (d < user.size/2 + puck.size/2);
     // Set fill(i.e. stroke color) based on whether they overlap
     if (overlap) {
        
-        intitialbackground = (maxbrightness - 0.8);
+        intitialbackground = (maxbrightness - 1.2);
     }
     else {
         intitialbackground = (maxbrightness + 1);
