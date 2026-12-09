@@ -6,7 +6,11 @@ Mona Belfedhal
 
 ## Description
 
-A collection of prototypes themed around light & darkness
+<img src="./assets/images/menu.png" width="800">
+
+A collection of 6 greyscale prototypes themed around light & darkness
+
+Some have simple mouse interactions, some are just animations
 
 ## Attribution
 
