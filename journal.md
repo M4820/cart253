@@ -167,7 +167,7 @@ For the title screen, maybe I can also try and make a simple menu in HTML/css, a
 
 ### 8/12/2026
 
-#### Final Project 3/3 (?)
+#### Final Project 3/4
 
 Admittedly, I had some time management troubles with this project, so I am missing an entry, and images for them. I don't think I can or should retroactively attempt to write or add them, so I will just write this last one instead.
 
