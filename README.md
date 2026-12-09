@@ -101,7 +101,11 @@ This website is a collection the prototyping work done in the CART253 course. It
 
 [Website Version](https://m4820.github.io/cart253/prototypes/arrays/arrays3/) | [Repository](https://github.com/M4820/cart253/tree/main/prototypes/arrays/arrays3)
 
+<<<<<<< HEAD
 ## Final Prototype
+=======
+## Final Project
+>>>>>>> 63cc0d7184554009a79b93bf59a6a22797f0faa1
 ### Shadow Play | [Journal Entries](https://m4820.github.io/cart253/journal#entry-8)
 <img src="images/menu.png" width="800">
 
