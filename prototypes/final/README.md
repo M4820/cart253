@@ -6,9 +6,12 @@ Mona Belfedhal
 
 ## Description
 
-A small collection of prototypes
+A collection of prototypes themed around light & darkness
 
 ## Attribution
+
+
+> - Main inspiration: [Hoshi Saga series](http://hoshisaga.jp/) by [Nekogames](http://nekogames.jp/)
 
 Credits for each prototype are included in their individual README.md files:
 > - [Prototype #1](https://github.com/M4820/cart253/blob/main/prototypes/final/pt1/README.md)

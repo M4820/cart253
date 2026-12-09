@@ -168,3 +168,49 @@ For the title screen, maybe I can also try and make a simple menu in HTML/css, a
 ### 8/12/2026
 
 #### Final Project 3/3 (?)
+
+Admittedly, I had some time management troubles with this project, so I am missing an entry, and images for them. I don't think I can or should retroactively attempt to write or add them, so I will just write this last one instead.
+
+The first big obstacle for this project was the menu screen, which took up a lot of my time initially. I decided to do like I said in the last entry, a "fake" menu with HTML/CSS. I feel a little down about it since I feel like I didn't get to overcome that obstacle. Although, during the presentations, I had noticed that some people were able to make it work, so those were very insightful. In order to actually get started on the prototypes, I felt like I had to see that menu first, so I was able to at least able to include some of the new knowledge I learned from my other class (I am really new at HTML/CSS stuff.) Still, I can't help but feel a little unaccomplished by that aspect... At least I have a clear goal in mind for any future projects like this. (Make a working menu screen/switch case stuff)
+
+Each prototype is numbered, so, I want to comment on them individually...
+
+##### 1
+
+The concept in my mind was clear for this one, just trying to depict an eclipse. The sun following the cursor was also inspired by one of the definitions of shadow being something like "following someone". As for the code itself, the overlapping was behaving really oddly for some time, I was able to get the circles to detect overlapping when they were static (as we've done in the past), but once I added the movement, it would get really buggy. I guess this was pretty cool though...
+
+<img src="images/pt1.gif" width="400">
+
+...But not what I wanted! However, I managed to solve this issue by myself, so that is one of the things I am proud of for this project.
+
+##### 2
+
+The shadowgraphy-inspired one... The idea was that you could try and make different shapes by overlapping the fading shadows. Initially, I wanted an indicator of which hand was currently selected as the cursor, but I wasn't able to make that work. I also wanted the array to progress with arrow keys (back and forward), but going back when you had the first one selected would just show nothing... 
+
+Throughout my other prototypes, I have been enjoying messing around with the framerate, so I wanted to do that again here too..
+
+##### 3
+
+A flashlight with a hidden ball. My very first idea was to have a bunch of random letters periodically show up and you would try to make a word out of it. I had trouble configuring the random letters, so, I changed my mind, and had it be a bouncing ball instead.
+
+##### 4
+
+A fading trail, once again, I was inspired by that same definition of shadow as the first one, so I found the idea of a trail to be fitting.
+
+##### 5
+
+An animation of some moving spotlights, I am happy with the result of this one. When I found out about the glowing effect, I kind of added them to almost all the prototypes, I find that it looks nice here... Maybe I went a bit overboard with them, but I had no idea you could even do that prior to this project! So, that was a cool learning experience...
+
+##### 6
+
+Moving clouds... My main takeaway from this one is... IMAGES !!! I GOT IMAGES TO WORK !!!!! This is something I have been struggling to get working throughout the entire semester, so doing this last just opened up a whole bunch of opportunities for the future!!! I used the horse race example from class as a reference.
+
+I just animated some simple looking clouds for this one, but in the future, I would really like to include more of my own (non-p5js) drawings!!!
+
+The code is a bit convoluted and repetitive for this one though. Since each cloud has a different xy position, I decided to separate them all into different functions, but I am sure that there is a way to group them more efficiently.
+
+##### Closing thoughts
+
+I think that one of my biggest worries is that I rely too much on existing code/examples. I have a lot of difficulty starting with nothing. I can't help but feel like what I have made so far is too derivative... I just want to emphasize that I have gotten a lot of help from the code I have referenced, and that a lot of the credit goes to their creators (which I have included in the READMEs of each prototype). In the future, I really want to learn to be more independent. I really enjoyed the live-coding sessions during class-time, because it allows me to know the thought process when faced with a blank project.
+
+Overall, even if I am a bit unsure of how satisfied I feel about the end the result, the outcome has given me a lot of hope for the future. I learned a lot of new things this semester, so I feel eager to further that knowledge...
